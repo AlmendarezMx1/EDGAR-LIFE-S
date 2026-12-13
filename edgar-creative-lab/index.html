@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portafolio multidisciplinario de Edgar: tecnología, diseño y creatividad.">
+    <title>Edgar | Creative Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header"><a class="logo" href="#inicio">EDGAR<span>.</span><small> CREATIVE LAB</small></a><button
+            class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <nav id="nav"><a href="#inicio">Inicio</a><a href="#sobre-mi">Sobre mí</a><a
+                href="#disciplinas">Disciplinas</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero wrap" id="inicio">
+            <div class="badge">✦ Creatividad · Tecnología · Innovación</div>
+            <h1>Hola, soy <span>Edgar.</span><br>Conecto ideas entre disciplinas.</h1>
+            <p>Exploro la programación, el diseño, la música, la automoción y la ciencia para convertir curiosidad en
+                proyectos creativos.</p>
+            <div class="actions"><a class="btn primary" href="#proyectos">Explorar proyectos ↗</a><a
+                    class="btn secondary" href="#contacto">Hablemos</a></div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orb"></div>
+                <div class="art-label">IDEAS / BUILD / CREATE</div>
+            </div>
+        </section>
+        <section class="wrap section" id="sobre-mi">
+            <div class="section-kicker">01 / IDENTIDAD</div>
+            <h2>Una mente curiosa. <span>Muchas disciplinas.</span></h2>
+            <p class="intro">Este espacio reúne lo que aprendo, diseño y construyo. Me interesa descubrir conexiones
+                entre tecnología, creatividad y soluciones del mundo real. Aquí compartiré mi evolución, experimentos y
+                proyectos.</p>
+        </section>
+        <section class="wrap section" id="disciplinas">
+            <div class="section-kicker">02 / EXPLORACIÓN</div>
+            <h2>Mis áreas de <span>interés</span></h2>
+            <div class="cards">
+                <article class="card">
+                    <div class="icon">⌘</div>
+                    <h3>Desarrollo web</h3>
+                    <p>HTML, CSS, JavaScript y experiencias interactivas.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">✦</div>
+                    <h3>Diseño creativo</h3>
+                    <p>Identidad visual, interfaces y conceptos gráficos.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">♫</div>
+                    <h3>Producción musical</h3>
+                    <p>Composición, ritmo y experimentación sonora.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">⚙</div>
+                    <h3>Automoción</h3>
+                    <p>Diseño, personalización y proyectos mecánicos.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">⚛</div>
+                    <h3>Ciencia y tecnología</h3>
+                    <p>Curiosidad, investigación y aprendizaje continuo.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">↗</div>
+                    <h3>Emprendimiento</h3>
+                    <p>Ideas, procesos y soluciones para nuevos proyectos.</p>
+                </article>
+            </div>
+        </section>
+        <section class="wrap section" id="proyectos">
+            <div class="section-kicker">03 / PORTAFOLIO</div>
+            <h2>Proyectos <span>y experimentos</span></h2>
+            <p class="intro">Una selección inicial de ideas. Sustituye las descripciones de ejemplo por tus trabajos y
+                enlaces reales.</p>
+            <div class="filters" role="group" aria-label="Filtrar proyectos"><button class="filter active"
+                    data-filter="todos" aria-pressed="true">Todos</button><button class="filter" data-filter="web"
+                    aria-pressed="false">Web</button><button class="filter" data-filter="diseno"
+                    aria-pressed="false">Diseño</button><button class="filter" data-filter="musica"
+                    aria-pressed="false">Música</button><button class="filter" data-filter="auto"
+                    aria-pressed="false">Automoción</button><button class="filter" data-filter="ciencia"
+                    aria-pressed="false">Ciencia</button><button class="filter" data-filter="negocios"
+                    aria-pressed="false">Negocios</button></div>
+            <div class="projects" id="project-list" aria-live="polite"></div>
+            <p id="project-count" class="count"></p>
+        </section>
+        <section class="wrap section contact" id="contacto">
+            <div class="section-kicker">04 / CONEXIÓN</div>
+            <h2>¿Construimos algo <span>interesante?</span></h2>
+            <p>Estoy abierto a conectar, intercambiar ideas y explorar colaboraciones.</p><a class="btn primary"
+                href="mailto:bardocksaya1995@gmail.com?subject=Hola%20Edgar">Enviar correo ↗</a>
+            <p class="note">Antes de publicar, cambia el correo de ejemplo por el tuyo.</p>
+        </section>
+    </main>
+    <footer class="wrap footer"><span>© <span id="year"></span> Edgar · Creative Lab</span><a href="#inicio">Volver
+            arriba ↑</a></footer>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
